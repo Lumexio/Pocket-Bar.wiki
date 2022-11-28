@@ -1,1 +1,1 @@
-Welcome to the Pocket-Bar wiki!
+#### En esta seccion podras encontrar como utilizar las "Rutas"  del propyecto pocket bar api , Routes/api.php
