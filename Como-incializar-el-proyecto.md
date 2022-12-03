@@ -1,12 +1,14 @@
-php :
-migracion :''' php artisan migrate:fresh --seed'''
-"php artisan serve'''
+Comandos para inicializar el proyecto, cada uno debe de correrse en una terminal diferente.
 
-'servidor de locla host de back para prod: ''npm run back-serve-prod"
+php : migracion :
+> php artisan migrate:fresh --seed
+> php artisan serve
 
+'servidor de local host de backend para producion:
+>npm run back-serve-prod
 
-pocket bar api (sockets): 
-'''npm run socket-serve-prod'''
+pocket bar api (web-sockets): 
+> npm run socket-serve-prod
 
-pocket bar front:
-''' npm run serve''' 
+pocket bar frontend:
+> npm run serve
