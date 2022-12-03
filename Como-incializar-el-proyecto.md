@@ -1,14 +1,25 @@
+
 Comandos para inicializar el proyecto, cada uno debe de correrse en una terminal diferente.
 
 php : migracion :
-> php artisan migrate:fresh --seed
+
+> php artisan migrate:fresh --seed 
+
 > php artisan serve
+https://media.discordapp.net/attachments/1022174467507630080/1048721614986035240/Screen_Shot_2022-12-03_at_4.04.58_p.m..png
 
 'servidor de local host de backend para producion:
->npm run back-serve-prod
 
-pocket bar api (web-sockets): 
-> npm run socket-serve-prod
+> npm run back-serve-prod
+https://media.discordapp.net/attachments/1022174467507630080/1048724175331807333/Screen_Shot_2022-12-03_at_4.15.23_p.m..png
+
+pocket bar api (web-sockets):
+
+>  npm run socket-serve-prod
+https://media.discordapp.net/attachments/1022174467507630080/1048724590794391653/Screen_Shot_2022-12-03_at_4.17.02_p.m..png
 
 pocket bar frontend:
 > npm run serve
+https://media.discordapp.net/attachments/1022174467507630080/1048725012439388233/Screen_Shot_2022-12-03_at_4.18.31_p.m..png?width=2160&height=962
+
+https://media.discordapp.net/attachments/1022174467507630080/1048725046891384942/Screen_Shot_2022-12-03_at_4.18.51_p.m..png
