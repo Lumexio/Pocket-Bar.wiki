@@ -1,12 +1,9 @@
-#### En esta seccion podras encontrar como utilizar las "Rutas"  del propyecto pocket bar api , Routes/api.php
+guia para usar las rutas y metodos para los "articulos" dentro de  pocket bar api
 
+#### articulo
+metodos:
+> /create
+> ArticuloController@store
 
-Estas son las rutas para interactuar con los productos :
-
- 		Route::post('/create', 'ArticuloController@store');  Sirve para agregar prodcutos
-		
-        Route::put('/update/{id}', 'ArticuloController@update');  Sirve para actualizar los productos creados
-		
-        Route::get('/list', 'ArticuloController@index');  Sirve para mostrar los productos creados 
-		
-        Route::delete('/delete/{id}', 'ArticuloController@destroy'); sirve para quitar los productos
+este es el metodo para crear los articulos , es un metodo **POST** 
+~~falta añadir su payload~~
