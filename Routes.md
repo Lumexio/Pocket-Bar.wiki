@@ -17,6 +17,8 @@ este es el metodo para crear los articulos , es un metodo **POST**
 metodo **PUT**  de actualizacion  enviando los parametros  dentro de : {id} , no se envian como objeto.
 
 > /list
+
 > ArticuloController@index
 
 metodo **GET**  para consultar los articulos que hemos creado.
+
