@@ -1,6 +1,7 @@
 
 
-Comandos para inicializar el proyecto, cada uno debe de correrse en una terminal diferente.
+Comandos para inicializar el proyecto, cada uno debe de correrse en una terminal diferente 
+(estando dentro de la carpeta de pocket bar , seleccionando pocket bar api o pocket bar frontend correspondientemente).
 
 php : migracion :
 
