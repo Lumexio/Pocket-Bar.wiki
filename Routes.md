@@ -22,3 +22,10 @@ metodo **PUT**  de actualizacion  enviando los parametros  dentro de : {id} , no
 
 metodo **GET**  para consultar los articulos que hemos creado.
 
+> /delete/{id}
+
+> ArticuloController@destroy
+
+**DELETE**
+envia el id del articulo , para eliminar el articulo , solo envia un id a la vez.
+
