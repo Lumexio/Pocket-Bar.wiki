@@ -10,6 +10,7 @@ php : migracion :
 con el siguente comando se inicia el servidor de laravel
 
 > php artisan serve
+![image](/uploads/33e14925054b6801aac42eab0f089a87/image.png)
 
 https://media.discordapp.net/attachments/1022174467507630080/1048721614986035240/Screen_Shot_2022-12-03_at_4.04.58_p.m..png
 
