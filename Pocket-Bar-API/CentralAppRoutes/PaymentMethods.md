@@ -42,6 +42,7 @@ Response:
 
 > POST /api/payment-method/create-setup-intent
 > Crea un intento de pago
+
 > [!NOTE]
 > Usa el metodo de pago que tenga por defecto el usuario
 
